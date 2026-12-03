@@ -1,0 +1,21 @@
+{
+  "name": "terry",
+  "version": "0.5.8",
+  "description": "One persistent travel agent across clients: compare trip frameworks and stays, preserve evidence and decisions, and continue together.",
+  "author": {
+    "name": "Terry Project"
+  },
+  "homepage": "https://terry-production.up.railway.app/about-terry.html",
+  "keywords": [
+    "travel",
+    "trip planning",
+    "concierge",
+    "maps",
+    "monitoring"
+  ],
+  "displayName": "Terry",
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "mcpServers": "./.mcp.json",
+  "icon": "./assets/logo.png"
+}

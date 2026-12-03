@@ -1,0 +1,17 @@
+{
+  "name": "terry",
+  "metadata": {
+    "description": "Terry: one persistent travel agent across clients"
+  },
+  "owner": {
+    "name": "Terry Project"
+  },
+  "plugins": [
+    {
+      "name": "terry",
+      "source": "./plugins/terry",
+      "version": "0.5.8",
+      "description": "One persistent travel agent across clients: compare trip frameworks and stays, preserve evidence and decisions, and continue together."
+    }
+  ]
+}
